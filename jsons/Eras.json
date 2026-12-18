@@ -20,7 +20,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+2] Happiness"],
             "Religious": ["Provides [+3 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+6 Culture] per turn"],
@@ -50,7 +50,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+2] Happiness"],
             "Religious": ["Provides [+3 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+6 Culture] per turn"],
@@ -92,7 +92,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+6 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+12 Culture] per turn"],
@@ -141,7 +141,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+6 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+12 Culture] per turn"],
@@ -209,7 +209,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+13 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+26 Culture] per turn"],
@@ -289,7 +289,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+13 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+26 Culture] per turn"],
@@ -367,7 +367,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+13 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+26 Culture] per turn"],
@@ -451,7 +451,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+13 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+26 Culture] per turn"],
@@ -549,7 +549,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+13 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+26 Culture] per turn"],
@@ -633,7 +633,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+13 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+26 Culture] per turn"],
@@ -719,7 +719,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+13 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+26 Culture] per turn"],
@@ -803,7 +803,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+13 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+26 Culture] per turn"],
@@ -887,7 +887,7 @@
             "Maritime": ["Provides [+2 Food] [in capital] per turn"],
             "Mercantile": ["Provides [+3] Happiness"],
             "Religious": ["Provides [+13 Faith] per turn"],
-            "Militaristic": ["Provides military units every ≈[20] turns"],
+            "Militaristic": ["Provides [{Military} {Land}] units every ≈[20] turns"],
         },
         "allyBonus": {
             "Cultured": ["Provides [+26 Culture] per turn"],
